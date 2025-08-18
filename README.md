@@ -1,1 +1,2 @@
-# GitfubActions練習用
+# GithubActions練習用
+
