@@ -1,7 +1,10 @@
-name: Test Workflow
-on: workflow_dispatch
+name: Hello World
+
+on: [push]
+
 jobs:
-  test:
+  say-hello:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "Test"
+      - name: Print Hello
+        run: echo "Hello, GitHub Actions!"
